@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "minecraft": "26.2",
+  "url": "https://github.com/bagghira05/daim-releases/releases/download/v1.0.0/daim-1.0.0.jar",
+  "sha256": "015d003f7eeadb21129a6462b731946a4fc6ec100cd3a93af5ff1c1b9452a6be",
+  "size": 2779715,
+  "notes": "The first public release of D.A.I.M.: waystones, teleport requests, graves, building tools, music, fishing, tavern\ngames and many small comforts in one mod. New since the last test versions:\n\n### Added\n\n- **Updates in the game**: D.A.I.M. looks for a new version on launch, shows what is new and installs it if you\n  want; it is active after a restart. The check can be turned off in the settings under Client, Updates.\n- **Version check**: when you join a server with a D.A.I.M. version that does not fit yours, you now see both\n  versions and what to do, instead of \"D.A.I.M. is not installed\" or misread settings. Players without the mod, or\n  with a version from before 1.0.0, are told which version the server needs.\n\n### Changed\n\n- **Update screen**: the patch notes are easier to read, with coloured headings, bullets, bold names and a\n  scroll bar, and the download shows its progress.\n\n"
+}
