@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0-rc1",
+  "minecraft": "26.2",
+  "url": "https://github.com/bagghira05/daim-releases/releases/download/v1.0.0-rc1/daim-1.0.0-rc1.jar",
+  "sha256": "8f6ac117d692ae32e71b883a221abeeee8783bd2a513f2ef8d0b9865c72f7f45",
+  "size": 2763195,
+  "notes": "Release candidate: the last test version before 1.0.0.\n\n### Added\n\n- **Updates in the game**: D.A.I.M. looks for a new version on launch and shows its patch notes. \"Update\"\n  downloads it, and it is active after a restart; \"Later\" leaves everything as it is. Nothing is installed without\n  asking. The check can be turned off, or started by hand, in the settings under Client, Updates.\n\n"
+}
